@@ -1,3 +1,4 @@
+# Getting Started
 ### Prerequisites
 - Node.js (v20.12.1 or higher)
 - npm (v10 or higher)
